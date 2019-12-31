@@ -1,23 +1,21 @@
-# How to control
-
-## Microsoft Windows
+# Microsoft Windows
 * Move : Arrow
 * Run : CTRL
 * Jump : ENTER
 * Use weapon / power : D
 * Skip cutscene / Menu access : ESC
 
-## Google Android
+# Google Android
 <p>No GUI</p>
 
-## Nintendo Switch
+# Nintendo Switch
 * Move : Left D-pad or Left joystick
 * Run : A or ZR
 * Jump : B
 * Use weapon / power : Y
 * Skip cutscene / Menu access : + or -
 
-## PlayStation Vita
+# PlayStation Vita
 * Move : Left D-pad or Left joystick
 * Run : Cross
 * Jump : Rond
